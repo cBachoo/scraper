@@ -2,9 +2,59 @@
     "url": "https://webview.games.umamusume.com/umamusume/contents/v/index.html#/info?p=1&c=0",
     "scouts": [
         {
+            "title": "New 2nd Anniversary Spotlight Pretty Derby and 2nd Anniversary Support Card Scouts coming soon!\n10:00 p.m., Nov 30, 2026 (UTC)",
+            "date": "10:00 p.m., Dec 1–9:59 p.m., Dec 25, 2026 (UTC)",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3150_L1796076000.png?c=20261021100057&version=1796101207428",
+            "featured_uma": [
+                "[Turbo Engine! Full Throttle!] Twin Turbo"
+            ],
+            "featured_supports": [
+                {
+                    "rarity": "SSR",
+                    "name": "[Chasing Eternal Glory] Progenitors and Guides"
+                },
+                {
+                    "rarity": "SSR",
+                    "name": "[Radiant] Mejiro Ramonu"
+                },
+                {
+                    "rarity": "SR",
+                    "name": "[Dead End: Blocking the Path] Jungle Pocket"
+                },
+                {
+                    "rarity": "SR",
+                    "name": "[Gentle and Sleek] Mejiro Dober"
+                },
+                {
+                    "rarity": "SR",
+                    "name": "[Your Laugh After School] Symboli Rudolf"
+                },
+                {
+                    "rarity": "SR",
+                    "name": "[Ah, Wonderful Saccharinity] Agnes Tachyon"
+                },
+                {
+                    "rarity": "SR",
+                    "name": "[Try a Sweet Swim Ring] Hishi Akebono"
+                },
+                {
+                    "rarity": "R",
+                    "name": "[Tracen Academy] Katsuragi Ace"
+                },
+                {
+                    "rarity": "R",
+                    "name": "[Tracen Academy] Mejiro Ramonu"
+                },
+                {
+                    "rarity": "R",
+                    "name": "[Tracen Academy] Jungle Pocket"
+                }
+            ]
+        },
+        {
             "title": "Spotlight Pretty Derby and Spotlight Support Card Scouts out now!\n10:00 p.m., Nov 21, 2026 (UTC)",
             "date": "10:00 p.m., Nov 21–9:59 p.m., Dec 2, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3148_L1795298400.png?c=20261102061531&version=1795928407210",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3148_L1795298400.png?c=20261102061531&version=1796101207428",
             "featured_uma": [
                 "[Wicked Punk] Shinko Windy"
             ]
@@ -14,7 +64,7 @@
         {
             "title": "The race event Champions Meeting: Pisces Cup is coming in mid-December!\n10:00 p.m., Nov 28, 2026 (UTC)",
             "date": "10:00 p.m., Nov 28, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30320302_L1795903200.png?c=20261002044145&version=1795928407210"
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30320302_L1795903200.png?c=20261002044145&version=1796101207428"
         },
         {
             "title": "The story event Sweet Memories Teatime has ended!\n10:00 p.m., Nov 23, 2026 (UTC)",
@@ -23,9 +73,9 @@
         },
         {
             "title": "The race event Champions Meeting: Aquarius Cup is here!\n10:00 p.m., Nov 21, 2026 (UTC)",
-            "date": "10:00 p.m., Nov 21–9:59 p.m., Nov 27, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30310202_L1795298400.png?c=20261008081626&version=1795928407210"
+            "date": "10:00 p.m., Nov 30, 2026 (UTC)",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Thumbnail/banner_30500003_L1796076000.png?c=20261002044935&version=1796101207428"
         }
     ],
-    "timestamp": "2026-11-29 05:01:01"
+    "timestamp": "2026-12-01 05:01:02"
 }
