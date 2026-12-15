@@ -2,72 +2,25 @@
     "url": "https://webview.games.umamusume.com/umamusume/contents/v/index.html#/info?p=1&c=0",
     "scouts": [
         {
-            "title": "3★ and SSR Guaranteed Head Start Scout Race 2 now available!\n10:00 p.m., Dec 1, 2026 (UTC)",
-            "date": "10:00 p.m., Dec 1, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_5015_L1796162400.png?c=20261106030102&version=1797138011869"
+            "title": "Lap 1/Lap 2 3★ Guaranteed and SSR Guaranteed Scouts out now!\n10:00 p.m., Dec 14, 2026 (UTC)",
+            "date": "10:00 p.m., Dec 14, 2026–9:59 p.m., Jan 2, 2027 (UTC)",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_5017_L1797285600.png?c=20261207102235&version=1797310807634"
         },
         {
-            "title": "2nd Anniversary Pretty Derby and 2nd Anniversary Support Card Scouts out now!\n10:00 p.m., Dec 1, 2026 (UTC)",
-            "date": "10:00 p.m., Dec 1–9:59 p.m., Dec 25, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3150_L1796162400.png?c=20261015105207&version=1797138011869",
+            "title": "Spotlight Pretty Derby and Spotlight Support Card Scouts out now!\n10:00 p.m., Dec 14, 2026 (UTC)",
+            "date": "10:00 p.m., Dec 14–9:59 p.m., Dec 24, 2026 (UTC)",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3152_L1797285600.png?c=20261207102200&version=1797310807634",
             "featured_uma": [
-                "[Turbo Engine! Full Throttle!] Twin Turbo"
-            ],
-            "featured_supports": [
-                {
-                    "rarity": "SSR",
-                    "name": "[Chasing Eternal Glory] Progenitors and Guides"
-                },
-                {
-                    "rarity": "SSR",
-                    "name": "[Radiant] Mejiro Ramonu"
-                },
-                {
-                    "rarity": "SR",
-                    "name": "[Dead End: Blocking the Path] Jungle Pocket"
-                },
-                {
-                    "rarity": "SR",
-                    "name": "[Gentle and Sleek] Mejiro Dober"
-                },
-                {
-                    "rarity": "SR",
-                    "name": "[Your Laugh After School] Symboli Rudolf"
-                },
-                {
-                    "rarity": "SR",
-                    "name": "[Ah, Wonderful Saccharinity] Agnes Tachyon"
-                },
-                {
-                    "rarity": "SR",
-                    "name": "[Try a Sweet Swim Ring] Hishi Akebono"
-                },
-                {
-                    "rarity": "R",
-                    "name": "[Tracen Academy] Katsuragi Ace"
-                },
-                {
-                    "rarity": "R",
-                    "name": "[Tracen Academy] Mejiro Ramonu"
-                },
-                {
-                    "rarity": "R",
-                    "name": "[Tracen Academy] Jungle Pocket"
-                }
+                "[Opulent Gem] Daiichi Ruby"
             ]
         }
     ],
     "events": [
         {
-            "title": "The story event Leap into a New World! is here!\n10:00 p.m., Dec 1, 2026 (UTC)",
-            "date": "10:00 p.m., Dec 1–9:59 p.m., Dec 15, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30100020_L1796162400.png?c=20261030093249&version=1797138011869"
-        },
-        {
-            "title": "The new Career Scenario Grandmasters: Legacies Immortal is here!\n10:00 p.m., Dec 1, 2026 (UTC)",
-            "date": "10:00 p.m., Dec 1, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_50500001_L1796162400.png?c=20261113024438&version=1797138011869"
+            "title": "The league selection period for the Champions Meeting: Pisces Cup has begun!\n10:00 p.m., Dec 14, 2026 (UTC)",
+            "date": "10:00 p.m., Dec 18–9:59 p.m., Dec 24, 2026 (UTC)",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30300302_L1797285600.png?c=20261207102740&version=1797310807634"
         }
     ],
-    "timestamp": "2026-12-13 05:00:56"
+    "timestamp": "2026-12-15 05:00:55"
 }
