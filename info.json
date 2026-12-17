@@ -4,12 +4,12 @@
         {
             "title": "Lap 1/Lap 2 3★ Guaranteed and SSR Guaranteed Scouts out now!\n10:00 p.m., Dec 14, 2026 (UTC)",
             "date": "10:00 p.m., Dec 14, 2026–9:59 p.m., Jan 2, 2027 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_5017_L1797285600.png?c=20261207102235&version=1797310807634"
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_5017_L1797285600.png?c=20261207102235&version=1797483604432"
         },
         {
             "title": "Spotlight Pretty Derby and Spotlight Support Card Scouts out now!\n10:00 p.m., Dec 14, 2026 (UTC)",
             "date": "10:00 p.m., Dec 14–9:59 p.m., Dec 24, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3152_L1797285600.png?c=20261207102200&version=1797310807634",
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/announce_banner_3152_L1797285600.png?c=20261207102200&version=1797483604432",
             "featured_uma": [
                 "[Opulent Gem] Daiichi Ruby"
             ]
@@ -17,10 +17,15 @@
     ],
     "events": [
         {
+            "title": "The story event Leap into a New World! has ended!\n10:00 p.m., Dec 15, 2026 (UTC)",
+            "date": "10:00 p.m., Dec 15, 2026 (UTC)",
+            "image": ""
+        },
+        {
             "title": "The league selection period for the Champions Meeting: Pisces Cup has begun!\n10:00 p.m., Dec 14, 2026 (UTC)",
             "date": "10:00 p.m., Dec 18–9:59 p.m., Dec 24, 2026 (UTC)",
-            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30300302_L1797285600.png?c=20261207102740&version=1797310807634"
+            "image": "https://assets-webview-umamusume-en.akamaized.net/contents/assets/images/uploads/Header/banner_30300302_L1797285600.png?c=20261207102740&version=1797483604432"
         }
     ],
-    "timestamp": "2026-12-15 05:00:55"
+    "timestamp": "2026-12-17 05:00:56"
 }
